@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Best Clothes brendi haqida — zamonaviy kiyim-kechak do'koni, tabiiy matolar sifati va mijozlarga xizmat." />
+  <title data-i18n="meta_title_about">Biz Haqimizda | Best Clothes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-vibrant" data-theme="light">
+  <!-- Yuqori aksiya lentasi -->
+  <div class="top-promo-bar" role="region" aria-label="Promo bar">
+    <div class="container top-promo-inner">
+      <span class="promo-pill" data-i18n="promo_pill_about">BEST CLOTHES STUDIO</span>
+      <p class="promo-text" data-i18n="promo_text">
+        500 000 so'mdan yuqori xaridlarga Toshkent bo'ylab bepul kuryer va uyda kiyib ko'rish xizmati!
+      </p>
+      <a href="contact.html" class="promo-link" data-i18n="nav_contact">Aloqa &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Asosiy Header (5 sahifa, Light/Dark va UZ/EN/RU) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Best Clothes home">
+        <span class="brand-badge">BC</span>
+        <span class="brand-text">
+          <strong>BEST CLOTHES</strong>
+          <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" class="nav-link" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" class="nav-link" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" class="nav-link active" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Light / Dark mode" title="Light / Dark mode">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openSearchModalBtn" aria-label="Search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Wishlist">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="cart-trigger-btn" id="openCartDrawerBtn" aria-label="Cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span data-i18n="cart_label">Savatcha</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sahifa sarlavhasi -->
+    <section class="page-header-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+          <span>/</span>
+          <span data-i18n="nav_about">Biz haqimizda</span>
+        </nav>
+        <div class="page-header-flex">
+          <div>
+            <h1 class="page-title" data-i18n="about_page_title">Yorqin ranglar va qulaylikni birlashtirgan kiyim brendi</h1>
+            <p class="page-desc" data-i18n="about_page_desc">
+              Best Clothes — har kuni o'zini ishonchli va erkin his qilishni istaganlar uchun yaratilgan zamonaviy kiyim-kechak do'koni.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brend tarixi -->
+    <section class="about-story-section section-padding">
+      <div class="container about-story-grid">
+        <div class="about-visual-card">
+          <img
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=950&q=80"
+            alt="Best Clothes showroom"
+            class="about-main-img"
+          />
+          <div class="about-floating-badge">
+            <strong>18,000+</strong>
+            <span data-i18n="about_badge_sub">Tanlangan obrazlar va liboslar</span>
+          </div>
+        </div>
+
+        <div class="about-text-content">
+          <span class="section-kicker" data-i18n="about_kicker">BIZNING FALSAFAMIZ</span>
+          <h2 data-i18n="about_h2">Kundalik kiyim ham ilhomlantiruvchi va yorqin bo'lishi kerak</h2>
+          <p data-i18n="about_p1">
+            Best Clothes har bir kolleksiyani fasl iqlimi, harakat erkinligi va yorqin ranglar uyg'unligini hisobga olgan holda shakllantiradi.
+          </p>
+          <p data-i18n="about_p2">
+            Saytimizda Light va Dark rejim hamda O'zbek, Ingliz va Rus tillari mavjud — har qanday foydalanuvchi uchun qulay.
+          </p>
+
+          <div class="about-metrics-grid">
+            <div class="metric-pill">
+              <strong>96%</strong>
+              <span data-i18n="metric_1">Tabiiy paxta va zig'ir ulushi</span>
+            </div>
+            <div class="metric-pill">
+              <strong>14 <span data-i18n="days_word">kun</span></strong>
+              <span data-i18n="metric_2">O'lchamni bepul almashtirish</span>
+            </div>
+            <div class="metric-pill">
+              <strong>5 <span data-i18n="pages_word">sahifa</span></strong>
+              <span data-i18n="metric_3">To'liq interaktiv veb-sayt</span>
+            </div>
+            <div class="metric-pill">
+              <strong>4.9 / 5</strong>
+              <span data-i18n="metric_4">Xaridorlar o'rtacha bahosi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Bosqichli Sifat Nazorati -->
+    <section class="quality-process-section section-padding">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker" data-i18n="qc_kicker">SIFAT STANDARTI</span>
+          <h2 class="section-title" data-i18n="qc_title">Vitrinaga chiqadigan har bir kiyim 4 bosqichda tekshiriladi</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="qc1_t">Mato zichligi va tarkibi</h3>
+            <p data-i18n="qc1_d">Xudi, futbolka va kurtkalar uchun matoning gramajini va ip sifatini tekshiramiz.</p>
+          </article>
+
+          <article class="process-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="qc2_t">Rang mustahkamligi testi</h3>
+            <p data-i18n="qc2_d">Yorqin ranglarning yuvish va quyosh nurida o'chmasligini sinovdan o'tkazamiz.</p>
+          </article>
+
+          <article class="process-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="qc3_t">Chok va furnitura nazorati</h3>
+            <p data-i18n="qc3_d">Har bir tugma, zamok, elastik manjet va ichki chok puxta tekshiriladi.</p>
+          </article>
+
+          <article class="process-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="qc4_t">Bug'lash va gigiyenik qadoq</h3>
+            <p data-i18n="qc4_d">Har bir buyurtma bug'da dazmollanib, toza va qulay qadoqda topshiriladi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="brand-badge">BC</span>
+          <span class="brand-text">
+            <strong>BEST CLOTHES</strong>
+            <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+          </span>
+        </a>
+        <p class="footer-desc" data-i18n="footer_desc">
+          O'zbekistondagi zamonaviy va yorqin kiyim-kechaklar brendi. Har bir fasl uchun qulay va sifatli liboslar.
+        </p>
+        <div class="footer-contact-pills">
+          <span>&#128222; +998 (71) 205-44-55</span>
+          <span data-i18n="addr_main">&#128205; Toshkent, Oybek ko'chasi, 24</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_pages">Sahifalar</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_cats">Kategoriyalar</h4>
+        <ul>
+          <li><a href="products.html?category=women" data-i18n="cat_women">Ayollar kiyimi</a></li>
+          <li><a href="products.html?category=men" data-i18n="cat_men">Erkaklar kiyimi</a></li>
+          <li><a href="products.html?category=outerwear" data-i18n="cat_outerwear">Kurtka va Paltolar</a></li>
+          <li><a href="products.html?category=hoodies" data-i18n="cat_hoodies">Xudi va Svitshot</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_hours">Ish vaqti</h4>
+        <ul>
+          <li data-i18n="hours_daily">Dushanba – Yakshanba: 10:00 – 22:00</li>
+          <li data-i18n="hours_online">Onlayn buyurtmalar: 24/7</li>
+          <li data-i18n="hours_exchange">Almashtirish kafolati: 14 kun</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 BEST CLOTHES. <span data-i18n="rights">Barcha huquqlar himoyalangan.</span></p>
+        <p>Light / Dark Mode &bull; UZ / EN / RU</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Savatcha yon paneli -->
+  <aside class="drawer-overlay" id="cartDrawerOverlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-label="Cart drawer">
+      <div class="drawer-header">
+        <h3 data-i18n="cart_title">Xarid savatchasi</h3>
+        <button type="button" class="close-drawer-btn" id="closeCartDrawerBtn" aria-label="Close">&times;</button>
+      </div>
+      <div class="drawer-body" id="cartItemsContainer">
+        <p class="empty-state-text" data-i18n="cart_empty">Savatchangiz hozircha bo'sh.</p>
+      </div>
+      <div class="drawer-footer">
+        <div class="cart-total-row">
+          <span data-i18n="cart_total">Jami summa:</span>
+          <strong id="cartTotalAmount">0 so'm</strong>
+        </div>
+        <button type="button" class="btn btn-primary btn-block" id="checkoutBtn" data-i18n="checkout_btn">Buyurtmani rasmiylashtirish</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Global Modal -->
+  <div class="modal-backdrop" id="globalModalBackdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" id="closeGlobalModalBtn" aria-label="Close">&times;</button>
+      <div id="globalModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast konteyneri -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Best Clothes — Zamonaviy kiyim-kechak do'koni. Light va Dark rejim, UZ / EN / RU tillar va 5 ta sahifali interaktiv tajriba." />
+  <title data-i18n="meta_title_index">Best Clothes | Zamonaviy Kiyimlar va Yorqin Moda Do'koni</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-vibrant" data-theme="light">
+  <!-- Yuqori aksiya lentasi -->
+  <div class="top-promo-bar" role="region" aria-label="Promo bar">
+    <div class="container top-promo-inner">
+      <span class="promo-pill" data-i18n="promo_pill">YANGI FASL 2026</span>
+      <p class="promo-text" data-i18n="promo_text">
+        500 000 so'mdan yuqori xaridlarga Toshkent bo'ylab bepul kuryer va uyda kiyib ko'rish xizmati!
+      </p>
+      <a href="products.html" class="promo-link" data-i18n="promo_link">Kolleksiyani ko'rish &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Asosiy Header (5 sahifa, Light/Dark va UZ/EN/RU) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Best Clothes home">
+        <span class="brand-badge">BC</span>
+        <span class="brand-text">
+          <strong>BEST CLOTHES</strong>
+          <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" class="nav-link" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" class="nav-link" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- 3 ta til almashtirgich: UZ / EN / RU -->
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+
+        <!-- Light / Dark mode tugmasi -->
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Light / Dark mode" title="Light / Dark mode">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openSearchModalBtn" aria-label="Search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Wishlist">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="cart-trigger-btn" id="openCartDrawerBtn" aria-label="Cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span data-i18n="cart_label">Savatcha</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero bo'limi -->
+    <section class="hero-section">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+        <span class="shape shape-3"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_eyebrow">TABIIY MATOLAR VA CHEKLANGAN DIZAYNERLIK KOLLEKSIYASI</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero_title_1">O'z uslubingizni</span>
+            <span class="gradient-text" data-i18n="hero_title_2"> yorqin ranglarda </span>
+            <span data-i18n="hero_title_3">namoyon eting</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Best Clothes bilan har kungi obrazingizni yangilang: 100% paxta xudilar, klassik kurtkalar, zamonaviy ko'ylaklar va qulay kundalik liboslar. Light va Dark rejimda qulay ko'ring, 3 tilda o'qing.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="products.html" class="btn btn-primary btn-lg">
+              <span data-i18n="cta_catalog">Katalogni ko'rish</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="lookbook.html" class="btn btn-secondary btn-lg" data-i18n="cta_lookbook">
+              Lookbook obrazlar
+            </a>
+          </div>
+
+          <div class="hero-stats-row">
+            <div class="stat-card">
+              <strong>18,000+</strong>
+              <span data-i18n="stat_customers">Doimiy xaridorlar</span>
+            </div>
+            <div class="stat-card">
+              <strong>100%</strong>
+              <span data-i18n="stat_fabric">Tabiiy va sifatli mato</span>
+            </div>
+            <div class="stat-card">
+              <strong>14 <span data-i18n="days_word">kun</span></strong>
+              <span data-i18n="stat_exchange">O'lchamni bepul almashtirish</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card main-showcase">
+            <div class="showcase-top-tags">
+              <span class="tag tag-hot">TREND 2026</span>
+              <span class="tag tag-year">5 PAGES &bull; UZ/EN/RU</span>
+            </div>
+
+            <div class="phone-visual-frame">
+              <img
+                src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80"
+                alt="Best Clothes collection"
+                class="phone-hero-img"
+              />
+              <div class="floating-spec spec-camera">
+                <strong>100% Organic Cotton</strong>
+                <span data-i18n="hero_badge_1">Nafas oluvchi yumshoq mato</span>
+              </div>
+              <div class="floating-spec spec-chip">
+                <strong>XS – XXL</strong>
+                <span data-i18n="hero_badge_2">Uyda kiyib ko'rish xizmati</span>
+              </div>
+            </div>
+
+            <div class="showcase-footer">
+              <div>
+                <h3 data-i18n="showcase_title">Vibrant Street &amp; Casual Look</h3>
+                <p data-i18n="showcase_desc">Erkaklar va ayollar uchun universal kapsula</p>
+              </div>
+              <div class="showcase-price">
+                <small data-i18n="price_from">Narxlar</small>
+                <strong data-i18n="showcase_price">185 000 so'mdan</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kategoriyalar Strip -->
+    <section class="brands-strip-section" aria-label="Categories">
+      <div class="container">
+        <div class="brands-grid">
+          <a href="products.html?category=women" class="brand-chip">
+            <span class="brand-chip-dot women"></span>
+            <span data-i18n="cat_women">Ayollar kiyimi</span>
+          </a>
+          <a href="products.html?category=men" class="brand-chip">
+            <span class="brand-chip-dot men"></span>
+            <span data-i18n="cat_men">Erkaklar kiyimi</span>
+          </a>
+          <a href="products.html?category=outerwear" class="brand-chip">
+            <span class="brand-chip-dot outerwear"></span>
+            <span data-i18n="cat_outerwear">Kurtka va Paltolar</span>
+          </a>
+          <a href="products.html?category=hoodies" class="brand-chip">
+            <span class="brand-chip-dot hoodies"></span>
+            <span data-i18n="cat_hoodies">Xudi va Svitshot</span>
+          </a>
+          <a href="products.html?category=denim" class="brand-chip">
+            <span class="brand-chip-dot denim"></span>
+            <span data-i18n="cat_denim">Jinsi va Sport</span>
+          </a>
+          <a href="lookbook.html" class="brand-chip">
+            <span class="brand-chip-dot sport"></span>
+            <span data-i18n="nav_lookbook">Lookbook</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eng mashhur kiyimlar vitrinasi -->
+    <section class="featured-phones-section section-padding" id="featuredClothes">
+      <div class="container">
+        <div class="section-header-flex">
+          <div>
+            <span class="section-kicker" data-i18n="bestsellers_kicker">BESTSELLERS</span>
+            <h2 class="section-title" data-i18n="bestsellers_title">Eng ko'p xarid qilinayotgan liboslar</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Category filter">
+            <button type="button" class="filter-tab active" data-filter="all" data-i18n="tab_all">Barchasi</button>
+            <button type="button" class="filter-tab" data-filter="women" data-i18n="tab_women">Ayollar</button>
+            <button type="button" class="filter-tab" data-filter="men" data-i18n="tab_men">Erkaklar</button>
+            <button type="button" class="filter-tab" data-filter="outerwear" data-i18n="tab_outerwear">Ustki kiyim</button>
+            <button type="button" class="filter-tab" data-filter="hoodies" data-i18n="tab_hoodies">Xudi</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="homeProductsGrid">
+          <!-- 1 -->
+          <article class="product-card" data-category="outerwear" data-id="bc-201">
+            <div class="product-card-badges">
+              <span class="badge-new">HIT</span>
+              <button type="button" class="wish-toggle" aria-label="Wishlist" data-id="bc-201">&#9825;</button>
+            </div>
+            <div class="product-img-box">
+              <img src="https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=700&q=80" alt="Oversize Denim Kurtka Sky Blue" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-brand" data-i18n="cat_outerwear_short">Ustki kiyim</span>
+                <span class="product-rating">&#9733; 4.9 (164)</span>
+              </div>
+              <h3 class="product-title">Oversize Denim Kurtka Sky Blue</h3>
+              <p class="product-specs" data-i18n="p201_specs">100% zich paxta denim &bull; S, M, L, XL</p>
+              <div class="product-price-row">
+                <div>
+                  <span class="old-price">560 000 so'm</span>
+                  <strong class="current-price">489 000 so'm</strong>
+                </div>
+                <span class="installment-tag">S / M / L / XL</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="bc-201" data-i18n="btn_add_cart">Savatchaga</button>
+                <button type="button" class="btn btn-outline quick-view-btn" data-id="bc-201" data-i18n="btn_view">Ko'rish</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="product-card" data-category="women" data-id="bc-202">
+            <div class="product-card-badges">
+              <span class="badge-sale">-15%</span>
+              <button type="button" class="wish-toggle" aria-label="Wishlist" data-id="bc-202">&#9825;</button>
+            </div>
+            <div class="product-img-box">
+              <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80" alt="Yorqin Blazer Kostyum Coral Pink" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-brand" data-i18n="cat_women_short">Ayollar</span>
+                <span class="product-rating">&#9733; 4.9 (142)</span>
+              </div>
+              <h3 class="product-title">Yorqin Blazer Kostyum Coral Pink</h3>
+              <p class="product-specs" data-i18n="p202_specs">Premium viskoza va zig'ir &bull; XS, S, M, L</p>
+              <div class="product-price-row">
+                <div>
+                  <span class="old-price">750 000 so'm</span>
+                  <strong class="current-price">640 000 so'm</strong>
+                </div>
+                <span class="installment-tag">XS / S / M / L</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="bc-202" data-i18n="btn_add_cart">Savatchaga</button>
+                <button type="button" class="btn btn-outline quick-view-btn" data-id="bc-202" data-i18n="btn_view">Ko'rish</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="product-card" data-category="hoodies" data-id="bc-203">
+            <div class="product-card-badges">
+              <span class="badge-new">UNISEX</span>
+              <button type="button" class="wish-toggle" aria-label="Wishlist" data-id="bc-203">&#9825;</button>
+            </div>
+            <div class="product-img-box">
+              <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=80" alt="Premium Fleece Xudi Electric Violet" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-brand" data-i18n="cat_hoodies_short">Xudi</span>
+                <span class="product-rating">&#9733; 4.8 (208)</span>
+              </div>
+              <h3 class="product-title">Premium Fleece Xudi Electric Violet</h3>
+              <p class="product-specs" data-i18n="p203_specs">380 GSM qalin paxta futer &bull; S, M, L, XL</p>
+              <div class="product-price-row">
+                <div>
+                  <span class="old-price">375 000 so'm</span>
+                  <strong class="current-price">320 000 so'm</strong>
+                </div>
+                <span class="installment-tag">S / M / L / XL</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="bc-203" data-i18n="btn_add_cart">Savatchaga</button>
+                <button type="button" class="btn btn-outline quick-view-btn" data-id="bc-203" data-i18n="btn_view">Ko'rish</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="product-card" data-category="men" data-id="bc-204">
+            <div class="product-card-badges">
+              <span class="badge-sale">-12%</span>
+              <button type="button" class="wish-toggle" aria-label="Wishlist" data-id="bc-204">&#9825;</button>
+            </div>
+            <div class="product-img-box">
+              <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=80" alt="Klassik Oxford Ko'ylak Pure White" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-brand" data-i18n="cat_men_short">Erkaklar</span>
+                <span class="product-rating">&#9733; 4.9 (119)</span>
+              </div>
+              <h3 class="product-title">Klassik Oxford Ko'ylak Pure White</h3>
+              <p class="product-specs" data-i18n="p204_specs">100% tabiiy paxta &bull; Slim &amp; Regular Fit</p>
+              <div class="product-price-row">
+                <div>
+                  <span class="old-price">315 000 so'm</span>
+                  <strong class="current-price">275 000 so'm</strong>
+                </div>
+                <span class="installment-tag">S / M / L / XL</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="bc-204" data-i18n="btn_add_cart">Savatchaga</button>
+                <button type="button" class="btn btn-outline quick-view-btn" data-id="bc-204" data-i18n="btn_view">Ko'rish</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="product-card" data-category="women" data-id="bc-205">
+            <div class="product-card-badges">
+              <span class="badge-new">BRIGHT</span>
+              <button type="button" class="wish-toggle" aria-label="Wishlist" data-id="bc-205">&#9825;</button>
+            </div>
+            <div class="product-img-box">
+              <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=700&q=80" alt="Yozgi Midi Ko'ylak Sunshine Yellow" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-brand" data-i18n="cat_women_short">Ayollar</span>
+                <span class="product-rating">&#9733; 4.8 (94)</span>
+              </div>
+              <h3 class="product-title">Yozgi Midi Ko'ylak Sunshine Yellow</h3>
+              <p class="product-specs" data-i18n="p205_specs">Yengil zig'ir va viskoza &bull; XS, S, M, L</p>
+              <div class="product-price-row">
+                <div>
+                  <span class="old-price">450 000 so'm</span>
+                  <strong class="current-price">395 000 so'm</strong>
+                </div>
+                <span class="installment-tag">XS / S / M / L</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="bc-205" data-i18n="btn_add_cart">Savatchaga</button>
+                <button type="button" class="btn btn-outline quick-view-btn" data-id="bc-205" data-i18n="btn_view">Ko'rish</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="product-card" data-category="outerwear" data-id="bc-206">
+            <div class="product-card-badges">
+              <span class="badge-sale">LIMITED</span>
+              <button type="button" class="wish-toggle" aria-label="Wishlist" data-id="bc-206">&#9825;</button>
+            </div>
+            <div class="product-img-box">
+              <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80" alt="Bomber Kurtka Emerald Green" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span class="product-brand" data-i18n="cat_outerwear_short">Ustki kiyim</span>
+                <span class="product-rating">&#9733; 4.9 (112)</span>
+              </div>
+              <h3 class="product-title">Bomber Kurtka Emerald Green</h3>
+              <p class="product-specs" data-i18n="p206_specs">Shamolga chidamli mato &bull; M, L, XL</p>
+              <div class="product-price-row">
+                <div>
+                  <span class="old-price">590 000 so'm</span>
+                  <strong class="current-price">520 000 so'm</strong>
+                </div>
+                <span class="installment-tag">M / L / XL</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="bc-206" data-i18n="btn_add_cart">Savatchaga</button>
+                <button type="button" class="btn btn-outline quick-view-btn" data-id="bc-206" data-i18n="btn_view">Ko'rish</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-center-cta">
+          <a href="products.html" class="btn btn-primary btn-lg" data-i18n="btn_all_catalog">Barcha kolleksiyani katalogda ko'rish &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yorqin Banner -->
+    <section class="promo-banner-section section-padding">
+      <div class="container">
+        <div class="vibrant-banner-card">
+          <div class="banner-text-col">
+            <span class="banner-pill" data-i18n="banner_pill">TOTAL LOOK TO'PLAMI</span>
+            <h2 data-i18n="banner_title">3 ta kiyim xarid qiling — 4-chisini mutlaqo bepul oling!</h2>
+            <p data-i18n="banner_desc">
+              Garderobingizni yangilashning eng foydali usuli: xudi, futbolka, jinsi shim yoki kurtkalarni birlashtiring va maxsus sovg'aga ega bo'ling.
+            </p>
+            <div class="banner-btn-row">
+              <a href="products.html" class="btn btn-light btn-lg" data-i18n="banner_btn_1">To'plam yig'ish</a>
+              <a href="contact.html" class="btn btn-ghost-light btn-lg" data-i18n="banner_btn_2">Aloqa markazi</a>
+            </div>
+          </div>
+
+          <div class="banner-visual-col">
+            <div class="tradein-steps-box">
+              <div class="t-step">
+                <span>01</span>
+                <div>
+                  <strong data-i18n="step1_t">Uyda kiyib ko'rish</strong>
+                  <p data-i18n="step1_d">Kuryer bir nechta o'lcham olib keladi, mosini tanlaysiz</p>
+                </div>
+              </div>
+              <div class="t-step">
+                <span>02</span>
+                <div>
+                  <strong data-i18n="step2_t">14 kunlik almashtirish</strong>
+                  <p data-i18n="step2_d">O'lcham yoki rang to'g'ri kelmasa, osongina almashtiramiz</p>
+                </div>
+              </div>
+              <div class="t-step">
+                <span>03</span>
+                <div>
+                  <strong data-i18n="step3_t">Light &amp; Dark + 3 Til</strong>
+                  <p data-i18n="step3_d">Saytni o'zingizga mos rejim va tilda boshqaring</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Afzalliklar -->
+    <section class="features-section section-padding">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker" data-i18n="adv_kicker">BIZNING USTUNLIKLAR</span>
+          <h2 class="section-title" data-i18n="adv_title">Nima uchun xaridorlar Best Clothes ni tanlaydi?</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box color-violet">
+            <div class="feature-icon">&#129525;</div>
+            <h3 data-i18n="adv1_t">Tabiiy va Yuvilishga Chidamli</h3>
+            <p data-i18n="adv1_d">Matolarimiz ko'p marta yuvilgandan keyin ham rangini va shaklini saqlaydi.</p>
+          </div>
+
+          <div class="feature-box color-coral">
+            <div class="feature-icon">&#128666;</div>
+            <h3 data-i18n="adv2_t">Uyda Kiyib Ko'rish</h3>
+            <p data-i18n="adv2_d">Toshkent bo'ylab qo'shimcha o'lcham bilan yetkazib berish xizmati.</p>
+          </div>
+
+          <div class="feature-box color-cyan">
+            <div class="feature-icon">&#128207;</div>
+            <h3 data-i18n="adv3_t">Aqlli O'lcham Yordamchisi</h3>
+            <p data-i18n="adv3_d">Bo'y va vaznga qarab aniq o'lchamni darhol hisoblab beramiz.</p>
+          </div>
+
+          <div class="feature-box color-amber">
+            <div class="feature-icon">&#127763;</div>
+            <h3 data-i18n="adv4_t">Light / Dark + UZ / EN / RU</h3>
+            <p data-i18n="adv4_d">Kunduzgi va tungi rejim hamda uch tilda to'liq interfeys.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mijozlar fikrlari -->
+    <section class="testimonials-section section-padding">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-kicker" data-i18n="rev_kicker">MIJOZLAR FIKRI</span>
+          <h2 class="section-title" data-i18n="rev_title">Xaridorlarimiz uslubimiz haqida nima deydi?</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="t-quote" data-i18n="rev1_q">
+              "Coral Pink blazer kostyumni buyurtma qildim. Mato sifati va tikilishi a'lo darajada! Uyda kiyib ko'rib M o'lchamni tanladim."
+            </p>
+            <div class="t-author">
+              <div class="t-avatar">N</div>
+              <div>
+                <strong>Nilufar Abdullayeva</strong>
+                <span data-i18n="loc_tashkent_1">Toshkent, Mirzo Ulug'bek</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="t-quote" data-i18n="rev2_q">
+              "Electric Violet xudi va oversize denim kurtka oldim. Rangi juda yorqin, ichidagi paxtasi yumshoq. Yuvgandan keyin ham kichraymadi."
+            </p>
+            <div class="t-author">
+              <div class="t-avatar">B</div>
+              <div>
+                <strong>Behruz Sobirov</strong>
+                <span data-i18n="loc_tashkent_2">Toshkent, Yunusobod</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="t-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="t-quote" data-i18n="rev3_q">
+              "Samarqandga tez yetib keldi. Saytda Dark mode va ingliz/rus tillarini almashtirish juda qulay ekan."
+            </p>
+            <div class="t-author">
+              <div class="t-avatar">D</div>
+              <div>
+                <strong>Dilnoza Xolmatova</strong>
+                <span data-i18n="loc_samarkand">Samarqand shahri</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="faq-section section-padding">
+      <div class="container faq-container">
+        <div class="section-header-center">
+          <span class="section-kicker" data-i18n="faq_kicker">KO'P BERILADIGAN SAVOLLAR</span>
+          <h2 class="section-title" data-i18n="faq_title">Buyurtma va o'lcham tanlash bo'yicha javoblar</h2>
+        </div>
+
+        <div class="faq-list" id="faqAccordion">
+          <div class="faq-item active">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span data-i18n="faq1_q">O'lcham menga to'g'ri kelmasa almashtirsam bo'ladimi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq1_a">Albatta! Xarid qilingan kundan boshlab 14 kun ichida kiyimni boshqa o'lcham yoki modelga bepul almashtirib beramiz.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq2_q">Toshkentda uyda kiyib ko'rish xizmati qanday ishlaydi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq2_a">Kuryerimiz qo'shni o'lchamni ham olib boradi — kiyib ko'rib, mosini tanlab to'lov qilasiz.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq3_q">Saytda til va Light/Dark rejimni qanday o'zgartirish mumkin?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p data-i18n="faq3_a">Yuqori paneldagi UZ / EN / RU tugmalari orqali tilni va oy/quyosh belgisi orqali Light/Dark rejimni bir zumda o'zgartirishingiz mumkin.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Obuna -->
+    <section class="newsletter-section section-padding">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <h2 data-i18n="news_title">Yangi kolleksiyalar va chegirmalarni o'tkazib yubormang!</h2>
+            <p data-i18n="news_desc">Manzilingizni qoldiring — birinchi buyurtmangizga 15% chegirma promokodini oling.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="text" id="newsletterInput" placeholder="Telegram @username yoki email..." required />
+            <button type="submit" class="btn btn-primary" data-i18n="news_btn">Promokod olish</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="brand-badge">BC</span>
+          <span class="brand-text">
+            <strong>BEST CLOTHES</strong>
+            <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+          </span>
+        </a>
+        <p class="footer-desc" data-i18n="footer_desc">
+          O'zbekistondagi zamonaviy va yorqin kiyim-kechaklar brendi. Har bir fasl uchun qulay va sifatli liboslar.
+        </p>
+        <div class="footer-contact-pills">
+          <span>&#128222; +998 (71) 205-44-55</span>
+          <span data-i18n="addr_main">&#128205; Toshkent, Oybek ko'chasi, 24</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_pages">Sahifalar</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_cats">Kategoriyalar</h4>
+        <ul>
+          <li><a href="products.html?category=women" data-i18n="cat_women">Ayollar kiyimi</a></li>
+          <li><a href="products.html?category=men" data-i18n="cat_men">Erkaklar kiyimi</a></li>
+          <li><a href="products.html?category=outerwear" data-i18n="cat_outerwear">Kurtka va Paltolar</a></li>
+          <li><a href="products.html?category=hoodies" data-i18n="cat_hoodies">Xudi va Svitshot</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_hours">Ish vaqti</h4>
+        <ul>
+          <li data-i18n="hours_daily">Dushanba – Yakshanba: 10:00 – 22:00</li>
+          <li data-i18n="hours_online">Onlayn buyurtmalar: 24/7</li>
+          <li data-i18n="hours_exchange">Almashtirish kafolati: 14 kun</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 BEST CLOTHES. <span data-i18n="rights">Barcha huquqlar himoyalangan.</span></p>
+        <p>Light / Dark Mode &bull; UZ / EN / RU</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Savatcha yon paneli -->
+  <aside class="drawer-overlay" id="cartDrawerOverlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-label="Cart drawer">
+      <div class="drawer-header">
+        <h3 data-i18n="cart_title">Xarid savatchasi</h3>
+        <button type="button" class="close-drawer-btn" id="closeCartDrawerBtn" aria-label="Close">&times;</button>
+      </div>
+      <div class="drawer-body" id="cartItemsContainer">
+        <p class="empty-state-text" data-i18n="cart_empty">Savatchangiz hozircha bo'sh.</p>
+      </div>
+      <div class="drawer-footer">
+        <div class="cart-total-row">
+          <span data-i18n="cart_total">Jami summa:</span>
+          <strong id="cartTotalAmount">0 so'm</strong>
+        </div>
+        <button type="button" class="btn btn-primary btn-block" id="checkoutBtn" data-i18n="checkout_btn">Buyurtmani rasmiylashtirish</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Global Modal -->
+  <div class="modal-backdrop" id="globalModalBackdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" id="closeGlobalModalBtn" aria-label="Close">&times;</button>
+      <div id="globalModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast konteyneri -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

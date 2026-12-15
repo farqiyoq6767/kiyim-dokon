@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Best Clothes kiyimlar katalogi — ayollar, erkaklar, ustki kiyimlar, xudilar, jinsi shimlar va sport liboslari." />
+  <title data-i18n="meta_title_products">Kiyimlar Katalogi | Best Clothes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-vibrant" data-theme="light">
+  <!-- Yuqori aksiya lentasi -->
+  <div class="top-promo-bar" role="region" aria-label="Promo bar">
+    <div class="container top-promo-inner">
+      <span class="promo-pill" data-i18n="promo_pill_cat">KATALOG 2026</span>
+      <p class="promo-text" data-i18n="promo_text">
+        500 000 so'mdan yuqori xaridlarga Toshkent bo'ylab bepul kuryer va uyda kiyib ko'rish xizmati!
+      </p>
+      <a href="#sizeRecommenderSection" class="promo-link" data-i18n="promo_link_size">O'lchamni aniqlash &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Asosiy Header (5 sahifa, Light/Dark va UZ/EN/RU) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Best Clothes home">
+        <span class="brand-badge">BC</span>
+        <span class="brand-text">
+          <strong>BEST CLOTHES</strong>
+          <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" class="nav-link active" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" class="nav-link" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Light / Dark mode" title="Light / Dark mode">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openSearchModalBtn" aria-label="Search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Wishlist">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="cart-trigger-btn" id="openCartDrawerBtn" aria-label="Cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span data-i18n="cart_label">Savatcha</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sahifa sarlavhasi -->
+    <section class="page-header-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+          <span>/</span>
+          <span data-i18n="nav_products">Kiyimlar</span>
+        </nav>
+        <div class="page-header-flex">
+          <div>
+            <h1 class="page-title" data-i18n="cat_page_title">Yorqin va qulay liboslar katalogi</h1>
+            <p class="page-desc" data-i18n="cat_page_desc">
+              Tabiiy paxta, zig'ir va zamonaviy matolardan tikilgan ayollar, erkaklar, ustki kiyim va streetwear modellari. O'lcham, kategoriya va narx bo'yicha qulay filtrlash.
+            </p>
+          </div>
+          <div class="catalog-quick-search">
+            <input type="search" id="catalogSearchInput" placeholder="Kiyim nomini yozing..." aria-label="Catalog search" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asosiy Katalog va Filtrlar -->
+    <section class="catalog-section section-padding">
+      <div class="container catalog-layout">
+        <!-- Chap tomondagi Filtrlar Paneli -->
+        <aside class="catalog-sidebar" aria-label="Catalog filters">
+          <div class="sidebar-header">
+            <h3 data-i18n="filter_title">Filtrlar</h3>
+            <button type="button" class="reset-filters-btn" id="resetFiltersBtn" data-i18n="filter_reset">Tozalash</button>
+          </div>
+
+          <!-- Kategoriya filtri -->
+          <div class="filter-group">
+            <h4 data-i18n="filter_cat">Kategoriya</h4>
+            <label class="checkbox-label">
+              <input type="checkbox" name="category" value="women" />
+              <span data-i18n="cat_women">Ayollar kiyimi</span>
+              <small>(3)</small>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="category" value="men" />
+              <span data-i18n="cat_men">Erkaklar kiyimi</span>
+              <small>(3)</small>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="category" value="outerwear" />
+              <span data-i18n="cat_outerwear">Kurtka va Paltolar</span>
+              <small>(2)</small>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="category" value="hoodies" />
+              <span data-i18n="cat_hoodies">Xudi va Svitshot</span>
+              <small>(2)</small>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="category" value="denim" />
+              <span data-i18n="cat_denim">Jinsi va Sport</span>
+              <small>(2)</small>
+            </label>
+          </div>
+
+          <!-- O'lcham filtri -->
+          <div class="filter-group">
+            <h4 data-i18n="filter_size">O'lcham</h4>
+            <div class="chip-select-group" id="sizeFilterGroup">
+              <button type="button" class="spec-chip active" data-size="all" data-i18n="tab_all">Barchasi</button>
+              <button type="button" class="spec-chip" data-size="XS">XS</button>
+              <button type="button" class="spec-chip" data-size="S">S</button>
+              <button type="button" class="spec-chip" data-size="M">M</button>
+              <button type="button" class="spec-chip" data-size="L">L</button>
+              <button type="button" class="spec-chip" data-size="XL">XL</button>
+            </div>
+          </div>
+
+          <!-- Maksimal narx -->
+          <div class="filter-group">
+            <div class="range-label-row">
+              <h4 data-i18n="filter_max_price">Maksimal narx</h4>
+              <strong id="maxPriceDisplay">900 000 so'm</strong>
+            </div>
+            <input type="range" id="priceRangeInput" min="150000" max="900000" step="25000" value="900000" />
+            <div class="range-minmax">
+              <span>150K</span>
+              <span>900K</span>
+            </div>
+          </div>
+
+          <!-- Qo'shimcha filtrlar -->
+          <div class="filter-group">
+            <h4 data-i18n="filter_special">Maxsus tanlov</h4>
+            <label class="checkbox-label">
+              <input type="checkbox" id="onlyDiscountCheckbox" />
+              <span data-i18n="filter_discount_only">Faqat chegirmadagi liboslar</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="inStockCheckbox" checked />
+              <span data-i18n="filter_in_stock">Sotuvda mavjud</span>
+            </label>
+          </div>
+
+          <!-- Yon paneldagi kartochka -->
+          <div class="sidebar-promo-card">
+            <span class="badge-new">LOOKBOOK</span>
+            <h4 data-i18n="sidebar_look_t">Tayyor yorqin obrazlar</h4>
+            <p data-i18n="sidebar_look_d">Stilistlarimiz tanlagan to'plamlarni ko'ring va bir tugmada savatchaga qo'shing.</p>
+            <a href="lookbook.html" class="btn btn-light btn-sm" data-i18n="nav_lookbook">Lookbook</a>
+          </div>
+        </aside>
+
+        <!-- O'ng tomondagi Kiyimlar Ro'yxati -->
+        <div class="catalog-main">
+          <div class="catalog-toolbar">
+            <p class="results-counter">
+              <span data-i18n="showing_label">Ko'rsatilmoqda:</span>
+              <strong id="visibleProductsCount">12</strong>
+              <span data-i18n="items_label">ta kiyim modeli</span>
+            </p>
+
+            <div class="sort-control">
+              <label for="sortSelect" data-i18n="sort_label">Saralash:</label>
+              <select id="sortSelect">
+                <option value="featured" data-i18n="sort_featured">Ommabopligi bo'yicha</option>
+                <option value="price-asc" data-i18n="sort_price_asc">Narx: Arzondan qimmatga</option>
+                <option value="price-desc" data-i18n="sort_price_desc">Narx: Qimmatdan arzonga</option>
+                <option value="name-asc" data-i18n="sort_name_asc">Nomi: A – Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 12 ta Kiyim Kartasi (main.js orqali tillarga moslanib render qilinadi) -->
+          <div class="products-grid catalog-grid" id="catalogProductsGrid"></div>
+
+          <!-- Filtr bo'yicha hech narsa topilmaganda -->
+          <div class="no-results-box hidden" id="noResultsBox">
+            <h3 data-i18n="no_results_t">Tanlangan filtrlar bo'yicha kiyim topilmadi</h3>
+            <p data-i18n="no_results_d">Filtrlarni o'zgartiring yoki barcha kolleksiyani qayta ko'rsating.</p>
+            <button type="button" class="btn btn-primary" id="clearNoResultsBtn" data-i18n="no_results_btn">Barcha kiyimlarni ko'rsatish</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shaxsiy O'lcham Tavsiya Kalkulyatori -->
+    <section class="calculator-section section-padding" id="sizeRecommenderSection">
+      <div class="container">
+        <div class="calc-card">
+          <div class="calc-info">
+            <span class="section-kicker" data-i18n="calc_kicker">AQLLI O'LCHAM YORDAMCHISI</span>
+            <h2 data-i18n="calc_title">Sizga mos kiyim o'lchamini 10 soniyada aniqlaymiz</h2>
+            <p data-i18n="calc_desc">
+              Bo'yingiz va vazningizni kiriting — Best Clothes kolleksiyasi uchun tavsiya etiladigan standart o'lchamni darhol ko'rsatamiz.
+            </p>
+            <ul class="calc-perks">
+              <li data-i18n="calc_p1">&#10003; Klassik va oversize uslub tafovuti hisobga olinadi</li>
+              <li data-i18n="calc_p2">&#10003; Toshkentda kuryer orqali kiyib ko'rish imkoni</li>
+              <li data-i18n="calc_p3">&#10003; 14 kun ichida bepul almashtirish kafolati</li>
+            </ul>
+          </div>
+
+          <div class="calc-controls">
+            <div class="calc-field">
+              <div class="calc-label-row">
+                <label for="heightRangeInput" data-i18n="calc_height">Bo'yingiz (sm):</label>
+                <strong id="heightDisplayText">172 sm</strong>
+              </div>
+              <input type="range" id="heightRangeInput" min="150" max="200" step="1" value="172" />
+            </div>
+
+            <div class="calc-field">
+              <div class="calc-label-row">
+                <label for="weightRangeInput" data-i18n="calc_weight">Vazningiz (kg):</label>
+                <strong id="weightDisplayText">70 kg</strong>
+              </div>
+              <input type="range" id="weightRangeInput" min="42" max="125" step="1" value="70" />
+            </div>
+
+            <div class="calc-result-panel">
+              <div>
+                <span data-i18n="calc_result_label">Tavsiya etilgan o'lcham:</span>
+                <strong id="recommendedSizeResult">M</strong>
+              </div>
+              <a href="#catalogProductsGrid" class="btn btn-primary" data-i18n="calc_back_btn">Katalogga qaytish</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="brand-badge">BC</span>
+          <span class="brand-text">
+            <strong>BEST CLOTHES</strong>
+            <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+          </span>
+        </a>
+        <p class="footer-desc" data-i18n="footer_desc">
+          O'zbekistondagi zamonaviy va yorqin kiyim-kechaklar brendi. Har bir fasl uchun qulay va sifatli liboslar.
+        </p>
+        <div class="footer-contact-pills">
+          <span>&#128222; +998 (71) 205-44-55</span>
+          <span data-i18n="addr_main">&#128205; Toshkent, Oybek ko'chasi, 24</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_pages">Sahifalar</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_cats">Kategoriyalar</h4>
+        <ul>
+          <li><a href="products.html?category=women" data-i18n="cat_women">Ayollar kiyimi</a></li>
+          <li><a href="products.html?category=men" data-i18n="cat_men">Erkaklar kiyimi</a></li>
+          <li><a href="products.html?category=outerwear" data-i18n="cat_outerwear">Kurtka va Paltolar</a></li>
+          <li><a href="products.html?category=hoodies" data-i18n="cat_hoodies">Xudi va Svitshot</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_hours">Ish vaqti</h4>
+        <ul>
+          <li data-i18n="hours_daily">Dushanba – Yakshanba: 10:00 – 22:00</li>
+          <li data-i18n="hours_online">Onlayn buyurtmalar: 24/7</li>
+          <li data-i18n="hours_exchange">Almashtirish kafolati: 14 kun</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 BEST CLOTHES. <span data-i18n="rights">Barcha huquqlar himoyalangan.</span></p>
+        <p>Light / Dark Mode &bull; UZ / EN / RU</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Savatcha yon paneli -->
+  <aside class="drawer-overlay" id="cartDrawerOverlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-label="Cart drawer">
+      <div class="drawer-header">
+        <h3 data-i18n="cart_title">Xarid savatchasi</h3>
+        <button type="button" class="close-drawer-btn" id="closeCartDrawerBtn" aria-label="Close">&times;</button>
+      </div>
+      <div class="drawer-body" id="cartItemsContainer">
+        <p class="empty-state-text" data-i18n="cart_empty">Savatchangiz hozircha bo'sh.</p>
+      </div>
+      <div class="drawer-footer">
+        <div class="cart-total-row">
+          <span data-i18n="cart_total">Jami summa:</span>
+          <strong id="cartTotalAmount">0 so'm</strong>
+        </div>
+        <button type="button" class="btn btn-primary btn-block" id="checkoutBtn" data-i18n="checkout_btn">Buyurtmani rasmiylashtirish</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Global Modal -->
+  <div class="modal-backdrop" id="globalModalBackdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" id="closeGlobalModalBtn" aria-label="Close">&times;</button>
+      <div id="globalModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast konteyneri -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

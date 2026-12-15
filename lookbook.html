@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Best Clothes Lookbook — yorqin kundalik, street va ofis obrazlari to'plamlari." />
+  <title data-i18n="meta_title_lookbook">Lookbook Obrazlar | Best Clothes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-vibrant" data-theme="light">
+  <!-- Yuqori aksiya lentasi -->
+  <div class="top-promo-bar" role="region" aria-label="Promo bar">
+    <div class="container top-promo-inner">
+      <span class="promo-pill" data-i18n="promo_pill_look">LOOKBOOK 2026</span>
+      <p class="promo-text" data-i18n="promo_text">
+        500 000 so'mdan yuqori xaridlarga Toshkent bo'ylab bepul kuryer va uyda kiyib ko'rish xizmati!
+      </p>
+      <a href="products.html" class="promo-link" data-i18n="promo_link">Kolleksiyani ko'rish &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Asosiy Header (5 sahifa, Light/Dark va UZ/EN/RU) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Best Clothes home">
+        <span class="brand-badge">BC</span>
+        <span class="brand-text">
+          <strong>BEST CLOTHES</strong>
+          <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" class="nav-link" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" class="nav-link active" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" class="nav-link" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Light / Dark mode" title="Light / Dark mode">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="openSearchModalBtn" aria-label="Search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Wishlist">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button type="button" class="cart-trigger-btn" id="openCartDrawerBtn" aria-label="Cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span data-i18n="cart_label">Savatcha</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sahifa sarlavhasi -->
+    <section class="page-header-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav_home">Bosh sahifa</a>
+          <span>/</span>
+          <span data-i18n="nav_lookbook">Lookbook</span>
+        </nav>
+        <div class="page-header-flex">
+          <div>
+            <h1 class="page-title" data-i18n="look_page_title">Tayyor yorqin obrazlar va kapsula to'plamlari</h1>
+            <p class="page-desc" data-i18n="look_page_desc">
+              Stilistlarimiz tomonidan bir-biriga moslangan kiyim kombinatsiyalari. Butun obrazni bir tugmada savatchaga qo'shing yoki alohida libosni tanlang.
+            </p>
+          </div>
+          <a href="products.html" class="btn btn-primary" data-i18n="cta_catalog">Katalogni ko'rish &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lookbook To'plamlari -->
+    <section class="lookbook-section section-padding">
+      <div class="container">
+        <div class="lookbook-grid">
+          <!-- Look 1 -->
+          <article class="lookbook-card">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=800&q=80" alt="Sky Street Look" loading="lazy" />
+              <span class="badge-new look-badge">LOOK 01 &bull; STREET</span>
+            </div>
+            <div class="lookbook-body">
+              <h2 data-i18n="look1_title">Sky Denim &amp; Neon Street</h2>
+              <p data-i18n="look1_desc">Shahar sayri va faol kun uchun jinsi kurtka, yorqin futbolka va keng jinsi shim uyg'unligi.</p>
+              <ul class="look-items-list">
+                <li>Oversize Denim Kurtka Sky Blue (489 000 so'm)</li>
+                <li>Heavyweight Futbolka Neon Cyan (185 000 so'm)</li>
+                <li>Wide-Leg Jinsi Shim Indigo Blue (410 000 so'm)</li>
+              </ul>
+              <div class="lookbook-footer">
+                <strong>1 084 000 so'm</strong>
+                <button type="button" class="btn btn-primary add-look-btn" data-ids="bc-201,bc-207,bc-209" data-i18n="btn_add_look">Obrazni savatchaga</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Look 2 -->
+          <article class="lookbook-card">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80" alt="Coral Chic Look" loading="lazy" />
+              <span class="badge-sale look-badge">LOOK 02 &bull; CHIC</span>
+            </div>
+            <div class="lookbook-body">
+              <h2 data-i18n="look2_title">Coral Blazer &amp; Berry Knit</h2>
+              <p data-i18n="look2_desc">Zamonaviy uchrashuvlar, ofis va kechki sayr uchun yorqin marjon va malina ranglari.</p>
+              <ul class="look-items-list">
+                <li>Yorqin Blazer Kostyum Coral Pink (640 000 so'm)</li>
+                <li>Kardigan Svitshot Berry Magenta (360 000 so'm)</li>
+                <li>Yozgi Midi Ko'ylak Sunshine Yellow (395 000 so'm)</li>
+              </ul>
+              <div class="lookbook-footer">
+                <strong>1 395 000 so'm</strong>
+                <button type="button" class="btn btn-primary add-look-btn" data-ids="bc-202,bc-210,bc-205" data-i18n="btn_add_look">Obrazni savatchaga</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Look 3 -->
+          <article class="lookbook-card">
+            <div class="lookbook-img-wrap">
+              <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80" alt="Violet Active Look" loading="lazy" />
+              <span class="badge-new look-badge">LOOK 03 &bull; COMFORT</span>
+            </div>
+            <div class="lookbook-body">
+              <h2 data-i18n="look3_title">Electric Violet &amp; Active</h2>
+              <p data-i18n="look3_desc">Qulaylikni yoqtiruvchilar uchun qalin paxta xudi, bomber kurtka va sport kostyumi.</p>
+              <ul class="look-items-list">
+                <li>Premium Fleece Xudi Electric Violet (320 000 so'm)</li>
+                <li>Bomber Kurtka Emerald Green (520 000 so'm)</li>
+                <li>Sport Kostyum Active Cobalt (465 000 so'm)</li>
+              </ul>
+              <div class="lookbook-footer">
+                <strong>1 305 000 so'm</strong>
+                <button type="button" class="btn btn-primary add-look-btn" data-ids="bc-203,bc-206,bc-212" data-i18n="btn_add_look">Obrazni savatchaga</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="brand-badge">BC</span>
+          <span class="brand-text">
+            <strong>BEST CLOTHES</strong>
+            <small data-i18n="brand_sub">FASHION &amp; STYLE</small>
+          </span>
+        </a>
+        <p class="footer-desc" data-i18n="footer_desc">
+          O'zbekistondagi zamonaviy va yorqin kiyim-kechaklar brendi. Har bir fasl uchun qulay va sifatli liboslar.
+        </p>
+        <div class="footer-contact-pills">
+          <span>&#128222; +998 (71) 205-44-55</span>
+          <span data-i18n="addr_main">&#128205; Toshkent, Oybek ko'chasi, 24</span>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_pages">Sahifalar</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Bosh sahifa</a></li>
+          <li><a href="products.html" data-i18n="nav_products">Kiyimlar</a></li>
+          <li><a href="lookbook.html" data-i18n="nav_lookbook">Lookbook</a></li>
+          <li><a href="about.html" data-i18n="nav_about">Biz haqimizda</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_cats">Kategoriyalar</h4>
+        <ul>
+          <li><a href="products.html?category=women" data-i18n="cat_women">Ayollar kiyimi</a></li>
+          <li><a href="products.html?category=men" data-i18n="cat_men">Erkaklar kiyimi</a></li>
+          <li><a href="products.html?category=outerwear" data-i18n="cat_outerwear">Kurtka va Paltolar</a></li>
+          <li><a href="products.html?category=hoodies" data-i18n="cat_hoodies">Xudi va Svitshot</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 data-i18n="footer_hours">Ish vaqti</h4>
+        <ul>
+          <li data-i18n="hours_daily">Dushanba – Yakshanba: 10:00 – 22:00</li>
+          <li data-i18n="hours_online">Onlayn buyurtmalar: 24/7</li>
+          <li data-i18n="hours_exchange">Almashtirish kafolati: 14 kun</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 BEST CLOTHES. <span data-i18n="rights">Barcha huquqlar himoyalangan.</span></p>
+        <p>Light / Dark Mode &bull; UZ / EN / RU</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Savatcha yon paneli -->
+  <aside class="drawer-overlay" id="cartDrawerOverlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-label="Cart drawer">
+      <div class="drawer-header">
+        <h3 data-i18n="cart_title">Xarid savatchasi</h3>
+        <button type="button" class="close-drawer-btn" id="closeCartDrawerBtn" aria-label="Close">&times;</button>
+      </div>
+      <div class="drawer-body" id="cartItemsContainer">
+        <p class="empty-state-text" data-i18n="cart_empty">Savatchangiz hozircha bo'sh.</p>
+      </div>
+      <div class="drawer-footer">
+        <div class="cart-total-row">
+          <span data-i18n="cart_total">Jami summa:</span>
+          <strong id="cartTotalAmount">0 so'm</strong>
+        </div>
+        <button type="button" class="btn btn-primary btn-block" id="checkoutBtn" data-i18n="checkout_btn">Buyurtmani rasmiylashtirish</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Global Modal -->
+  <div class="modal-backdrop" id="globalModalBackdrop" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" id="closeGlobalModalBtn" aria-label="Close">&times;</button>
+      <div id="globalModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast konteyneri -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
